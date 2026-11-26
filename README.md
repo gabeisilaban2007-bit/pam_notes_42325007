@@ -1,17 +1,12 @@
-# pam_notes
+# PAM Notes
 
-A new Flutter project.
+Aplikasi Flutter: login (email/password + Google), catatan Firestore,
+peta flutter_map, cuaca OpenWeather, dan banner AdMob (ID uji).
 
-## Getting Started
+## Menjalankan
+1. `flutter pub get`
+2. Hubungkan Firebase: `flutterfire configure --project=<ID_PROJECT>`
+3. Isi `WEB_CLIENT_ID` di `lib/services/auth_service.dart`
+4. `flutter run --dart-define=OWM_KEY=<API_KEY_OPENWEATHER>`
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+File rahasia (google-services.json, firebase_options.dart) tidak disertakan.
